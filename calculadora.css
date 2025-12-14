@@ -1,0 +1,30 @@
+#botones {
+    margin: 10px;
+}
+#caf {
+    margin: 10px;
+    color: red;
+    border-radius: 4px;
+}
+#fac {
+    margin: 10px;
+    color: blue;
+    border-radius: 4px;
+}
+#fac:hover {
+    color: green;
+}
+#caf:hover {
+    color:green;
+}
+#convertir {
+    margin: 10px;
+}
+#convertir:hover {
+    transform: scale(1.35);
+    background-color: aquamarine;
+    border-radius: 6px;
+}
+#error {
+    color: red;
+}
